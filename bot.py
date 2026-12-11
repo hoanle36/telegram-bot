@@ -28,7 +28,7 @@ WORLD_FEEDS = [
 ]
 
 
-GEMINI_MODELS = ["gemini-4-hydrogen", "gemini-3.5-flash-lite"]
+GEMINI_MODELS = ["gemini-3.5-flash-lite", "gemini-4-hydrogen"]
 
 
 @dataclass
