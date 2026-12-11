@@ -2,8 +2,8 @@ name: Daily Telegram News
 
 on:
   schedule:
-    # 01:00 UTC = 08:00 sáng giờ Việt Nam (UTC+7)
-    - cron: "0 1 * * *"
+    # 00:57 UTC = 07:57 sáng giờ Việt Nam (tránh phút :00 cao điểm hay bị GitHub bỏ qua/trễ)
+    - cron: "57 0 * * *"
   workflow_dispatch:
 
 jobs:
